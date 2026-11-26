@@ -1,0 +1,56 @@
+{
+  "short_name": "SmartCare",
+  "name": "SmartCare Hospital Management System",
+  "description": "Digital healthcare solution for South African public hospitals with AI triage and real-time queue management",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#667eea",
+  "background_color": "#667eea",
+  "orientation": "portrait-primary",
+  "categories": ["health", "medical", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Patient Check-in",
+      "short_name": "Check-in",
+      "description": "Quick patient registration",
+      "url": "/?checkin=true",
+      "icons": [{ "src": "logo192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Staff Dashboard",
+      "short_name": "Dashboard",
+      "description": "View queue and staff",
+      "url": "/?staff=true",
+      "icons": [{ "src": "logo192.png", "sizes": "192x192" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot1.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "platform": "android"
+    }
+  ],
+  "prefer_related_applications": false,
+  "related_applications": []
+}

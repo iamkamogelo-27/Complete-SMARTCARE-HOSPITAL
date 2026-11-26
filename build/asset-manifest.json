@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.187fa7f4.css",
+    "main.js": "/static/js/main.0203a796.js",
+    "static/media/landing-hero.jpg": "/static/media/landing-hero.1e605f028695e6bdf81f.jpg",
+    "index.html": "/index.html",
+    "main.187fa7f4.css.map": "/static/css/main.187fa7f4.css.map",
+    "main.0203a796.js.map": "/static/js/main.0203a796.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.187fa7f4.css",
+    "static/js/main.0203a796.js"
+  ]
+}
